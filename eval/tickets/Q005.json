@@ -1,0 +1,29 @@
+{
+  "ticket_id": "Q005",
+  "customer_id": "C103",
+  "reference_time": "2026-11-30T12:30:00+07:00",
+  "customer": {
+    "plan": "Starter",
+    "tenure_months": 3,
+    "site_code": null,
+    "locker_count": null,
+    "previous_contact_count": 0
+  },
+  "messages": [
+    {
+      "id": "M1",
+      "sent_at": "2026-11-30T09:00:00+07:00",
+      "text": "Labels were coming out half size yesterday."
+    },
+    {
+      "id": "M2",
+      "sent_at": "2026-11-30T10:00:00+07:00",
+      "text": "Actual size fixed it, they are perfect now. Consider that one closed."
+    },
+    {
+      "id": "M3",
+      "sent_at": "2026-11-30T11:30:00+07:00",
+      "text": "Different question: could the app print them for me every night at 9? Only an idea."
+    }
+  ]
+}

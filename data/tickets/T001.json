@@ -1,0 +1,29 @@
+{
+  "ticket_id": "T001",
+  "customer_id": "C101",
+  "reference_time": "2026-11-30T12:30:00+07:00",
+  "customer": {
+    "plan": "Shop",
+    "tenure_months": 11,
+    "site_code": null,
+    "locker_count": null,
+    "previous_contact_count": 0
+  },
+  "messages": [
+    {
+      "id": "M1",
+      "sent_at": "2026-11-30T09:40:00+07:00",
+      "text": "I topped up 1,500 baht by PromptPay this morning and the credit still isn't in my account."
+    },
+    {
+      "id": "M2",
+      "sent_at": "2026-11-30T11:05:00+07:00",
+      "text": "The app told me the QR had expired so I paid again. My bank has now taken 3,000 baht and the balance still says 0."
+    },
+    {
+      "id": "M3",
+      "sent_at": "2026-11-30T12:24:00+07:00",
+      "text": "Without credit I can't buy labels, and the courier collects 38 parcels from me at 14:00. Please look at both payments before that."
+    }
+  ]
+}

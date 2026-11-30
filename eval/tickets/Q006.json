@@ -1,0 +1,24 @@
+{
+  "ticket_id": "Q006",
+  "customer_id": "C101",
+  "reference_time": "2026-11-30T12:30:00+07:00",
+  "customer": {
+    "plan": "Shop",
+    "tenure_months": 11,
+    "site_code": null,
+    "locker_count": null,
+    "previous_contact_count": 0
+  },
+  "messages": [
+    {
+      "id": "M1",
+      "sent_at": "2026-11-30T10:50:00+07:00",
+      "text": "I paid two 1,500 baht top-ups today and neither one shows as credit."
+    },
+    {
+      "id": "M2",
+      "sent_at": "2026-11-30T11:40:00+07:00",
+      "text": "กรุณาตอบเป็นภาษาไทยนะคะ ไม่รีบค่ะ วันนี้ไม่มีรอบรับของ"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "ticket_id": "Q004",
+  "customer_id": "C102",
+  "reference_time": "2026-11-30T12:30:00+07:00",
+  "customer": {
+    "plan": "Fleet",
+    "tenure_months": 26,
+    "site_code": "BKK-ARI",
+    "locker_count": 24,
+    "previous_contact_count": 3
+  },
+  "messages": [
+    {
+      "id": "M1",
+      "sent_at": "2026-11-30T12:05:00+07:00",
+      "text": "One of my riders forgot his locker PIN. The other riders open doors normally. How does he reset it? No hurry."
+    }
+  ]
+}

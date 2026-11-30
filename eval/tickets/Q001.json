@@ -1,0 +1,24 @@
+{
+  "ticket_id": "Q001",
+  "customer_id": "C102",
+  "reference_time": "2026-11-30T12:30:00+07:00",
+  "customer": {
+    "plan": "Fleet",
+    "tenure_months": 26,
+    "site_code": "BKK-ARI",
+    "locker_count": 24,
+    "previous_contact_count": 3
+  },
+  "messages": [
+    {
+      "id": "M1",
+      "sent_at": "2026-11-30T11:50:00+07:00",
+      "text": "Nobody can get parcels out at Ari. Nine pickups failed, the screen says \"ประตูไม่ตอบสนอง\"."
+    },
+    {
+      "id": "M2",
+      "sent_at": "2026-11-30T12:20:00+07:00",
+      "text": "There are insulin pens in door 12 for a patient who is due a dose at 13:30. Please answer in English."
+    }
+  ]
+}

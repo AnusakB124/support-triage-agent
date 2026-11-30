@@ -1,0 +1,29 @@
+{
+  "ticket_id": "T003",
+  "customer_id": "C103",
+  "reference_time": "2026-11-30T12:30:00+07:00",
+  "customer": {
+    "plan": "Starter",
+    "tenure_months": 3,
+    "site_code": null,
+    "locker_count": null,
+    "previous_contact_count": 0
+  },
+  "messages": [
+    {
+      "id": "M1",
+      "sent_at": "2026-11-28T16:10:00+07:00",
+      "text": "Hi! Which label size should I pick for a thermal printer?"
+    },
+    {
+      "id": "M2",
+      "sent_at": "2026-11-29T09:30:00+07:00",
+      "text": "Thanks, I set it to 100x150. The labels come out at maybe half the size with a wide white border though."
+    },
+    {
+      "id": "M3",
+      "sent_at": "2026-11-30T12:10:00+07:00",
+      "text": "Scanners still read them so I can keep shipping. One more thing, can the app print the day's labels by itself at 8 every morning?"
+    }
+  ]
+}

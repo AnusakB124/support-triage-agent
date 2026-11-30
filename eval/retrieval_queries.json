@@ -1,0 +1,59 @@
+[
+  {
+    "id": "R01",
+    "language": "en",
+    "query": "Paid two PromptPay top-ups but the balance is still zero",
+    "relevant_ids": [
+      "credit-missing",
+      "payment-duplicates"
+    ]
+  },
+  {
+    "id": "R02",
+    "language": "th",
+    "query": "เติมเงินพร้อมเพย์สองรอบ ธนาคารตัดแล้วแต่เครดิตไม่เข้า",
+    "relevant_ids": [
+      "credit-missing",
+      "payment-duplicates"
+    ]
+  },
+  {
+    "id": "R03",
+    "language": "th",
+    "query": "ไรเดอร์หลายคนเปิดประตูตู้ไม่ได้ แต่ dashboard ขึ้นออนไลน์",
+    "relevant_ids": [
+      "locker-doors"
+    ]
+  },
+  {
+    "id": "R04",
+    "language": "en",
+    "query": "Thermal label is half size with a white border",
+    "relevant_ids": [
+      "label-thermal-scaling"
+    ]
+  },
+  {
+    "id": "R05",
+    "language": "th",
+    "query": "ให้แอปพิมพ์ label เองตอนแปดโมงเช้าทุกวันได้ไหม",
+    "relevant_ids": [
+      "label-scheduling"
+    ]
+  },
+  {
+    "id": "R06",
+    "language": "en",
+    "query": "Rider forgot the locker PIN",
+    "relevant_ids": [
+      "pin-reset"
+    ]
+  },
+  {
+    "id": "R07",
+    "language": "en",
+    "query": "Erase all my personal data and close the account",
+    "relevant_ids": [],
+    "manual_check": "No article answers this. Ranked results must not be mistaken for an answer."
+  }
+]

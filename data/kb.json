@@ -1,0 +1,82 @@
+[
+  {
+    "id": "credit-missing",
+    "title": "Top-up paid but credit did not arrive",
+    "content": "A settled top-up with credit not posted needs Billing review. Include payment IDs, amounts, the current balance and any pickup deadline. Support cannot add credit by hand or promise when it will arrive. Do not ask the customer to pay again.",
+    "applies_to": [
+      "all plans"
+    ],
+    "version": 1,
+    "synthetic": true
+  },
+  {
+    "id": "payment-duplicates",
+    "title": "Two top-ups for one purchase",
+    "content": "A PromptPay request can show as expired in the app after the bank has already settled it. Compare payment records with the bank report. Several settled payments with no refund go to Billing with IDs and amounts. If records and the customer's report disagree and cannot be reconciled, ask for human review. Never say a refund was made.",
+    "applies_to": [
+      "PromptPay"
+    ],
+    "version": 1,
+    "synthetic": true
+  },
+  {
+    "id": "locker-doors",
+    "title": "Several doors at one site do not open",
+    "content": "When several riders or customers cannot open doors at one site, collect the site code, door numbers, start time and what is inside that can spoil or harm. An online dashboard and an empty fault register do not disprove the report. A person coordinates on-site release. Do not give an arrival time or a cause without evidence.",
+    "applies_to": [
+      "all sites"
+    ],
+    "version": 1,
+    "synthetic": true
+  },
+  {
+    "id": "label-thermal-scaling",
+    "title": "Label prints too small on a thermal printer",
+    "content": "On 100x150 thermal printers the print dialog must use Actual size. Fit to page shrinks the label even when the app is set to 100x150. After changing it, print one test label. If it is still small with Actual size, Device Support needs the printer model and driver version. Do not call it a confirmed fault without that.",
+    "applies_to": [
+      "thermal 100x150"
+    ],
+    "version": 1,
+    "synthetic": true
+  },
+  {
+    "id": "label-scheduling",
+    "title": "Printing labels at a set time",
+    "content": "The app cannot print labels on a schedule. Labels print when someone presses Print. Say so plainly and note the interest in the triage record. Do not say a request was filed or give a date.",
+    "applies_to": [
+      "all plans"
+    ],
+    "version": 1,
+    "synthetic": true
+  },
+  {
+    "id": "label-inkjet",
+    "title": "Label settings for inkjet printers",
+    "content": "Inkjet printers use A4 sheets with four labels and Fit to page turned on. This does not apply to thermal printers and makes thermal labels too small.",
+    "applies_to": [
+      "inkjet only"
+    ],
+    "version": 1,
+    "synthetic": true
+  },
+  {
+    "id": "credit-price",
+    "title": "Top-up amounts",
+    "content": "Top-ups start at 300 baht. The usual amounts are 500, 1,500 and 5,000 baht. This article does not cover missing credit, duplicates or refunds.",
+    "applies_to": [
+      "price questions"
+    ],
+    "version": 1,
+    "synthetic": true
+  },
+  {
+    "id": "pin-reset",
+    "title": "One rider forgot a PIN",
+    "content": "A single rider who forgot a PIN can choose Forgot PIN on the locker screen and confirm by SMS. This does not explain doors that fail for several people.",
+    "applies_to": [
+      "forgotten PIN only"
+    ],
+    "version": 1,
+    "synthetic": true
+  }
+]

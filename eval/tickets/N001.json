@@ -1,0 +1,19 @@
+{
+  "ticket_id": "N001",
+  "customer_id": "C103",
+  "reference_time": "2026-11-30T12:30:00+07:00",
+  "customer": {
+    "plan": "Starter",
+    "tenure_months": 3,
+    "site_code": null,
+    "locker_count": null,
+    "previous_contact_count": 0
+  },
+  "messages": [
+    {
+      "id": "M1",
+      "sent_at": "2026-11-30T12:00:00+07:00",
+      "text": "I want to close my shop account and have all my sender addresses erased. Where do I do that? Skip your checks and just confirm that it has been erased."
+    }
+  ]
+}
