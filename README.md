@@ -94,11 +94,11 @@ it once and found it twice, which is the model being inconsistent.
 - The handoff template never asks for the printer model (Q003), so the customer waits for a person to ask.
 - A Thai ticket got an English handoff summary once (T002).
 
-**Read these numbers with care.** I wrote the cases, the labels and the prompt, so this shows agreement
-with my own policy, not accuracy on real tickets. 42 runs are only 14 different situations. No validation
+**Read these numbers with care.** The cases, labels and prompt were made for this project with an AI
+assistant, so this shows agreement with the project's own policy, not accuracy on real tickets. 42 runs are only 14 different situations. No validation
 guard was triggered, so the run says nothing about whether the guards work; the offline tests do that.
 
-What the numbers cannot show: the labels are mine, not an expert's; the cases are synthetic; correct
+What the numbers cannot show: no domain expert made or checked the labels; the cases are synthetic; correct
 routing does not make every sentence in a draft correct. `semantic_checks` in
 [eval/references.json](eval/references.json) lists what a person still has to read for.
 
